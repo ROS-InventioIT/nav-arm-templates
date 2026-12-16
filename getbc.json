@@ -387,6 +387,7 @@
         "ScriptCommandToExecute": "powershell.exe -executionpolicy unrestricted -file ",
         "azureSqlServer": "[concat('sql', replace(tolower(variables('vmName')),'-',''))]",
         "azureSqlServerDnsName": "[concat(variables('azureSqlServer'),'.database.windows.net')]",
+		"setupTemplateUri": "https://raw.githubusercontent.com/ROS-InventioIT/nav-arm-templates/refs/heads/main/getbc.json",
 		"SqlCollation": "Latin1_General_100_CS_AS"
     },
     "resources": [
