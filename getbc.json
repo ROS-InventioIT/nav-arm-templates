@@ -4,7 +4,7 @@
     "parameters": {
         "vmName": {
             "type": "string",
-			"defaultValue": "",
+			"defaultValue": "vm-bcAppDev1",
             "minLength": 3,
             "metadata": {
                 "Description": "Select the name of the deployment"
